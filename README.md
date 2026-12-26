@@ -1,2 +1,2 @@
-# pmis-infosys-internship-weekend-assignments
+# pmis-infosys-internship-assignments
 As a part of my internship at Infosys through PMIS, for specialization training of Artificial Intelligence and Machine Learning, this repo contains the solutions to the asigned weekly assignments
